@@ -1,0 +1,19 @@
+{
+  "slug": "menu-items",
+  "documents": [
+    {"data":{"name":"Adobo","category":"dish","price":60,"soldOut":false}},
+    {"data":{"name":"Sinigang","category":"dish","price":70,"soldOut":true}},
+    {"data":{"name":"Tinola","category":"dish","price":65,"soldOut":false}},
+    {"data":{"name":"Pritong Isda","category":"dish","price":55,"soldOut":false}},
+    {"data":{"name":"Pinakbet","category":"dish","price":40,"soldOut":false}},
+    {"data":{"name":"Rice","category":"dish","price":15,"soldOut":false}},
+    {"data":{"name":"Leche Flan","category":"dessert","price":45,"soldOut":false}},
+    {"data":{"name":"Turon","category":"dessert","price":25,"soldOut":false}},
+    {"data":{"name":"Buko Pandan","category":"dessert","price":40,"soldOut":false}},
+    {"data":{"name":"Calamansi Juice","category":"drinks","price":30,"soldOut":false}},
+    {"data":{"name":"Sago't Gulaman","category":"drinks","price":35,"soldOut":false}},
+    {"data":{"name":"Bottled Water","category":"drinks","price":20,"soldOut":false}}
+  ],
+  "returning": true,
+  "overrideAccess": true
+}
